@@ -80,8 +80,8 @@ yarn build
 ```
 
 ## 6. CI Pipelines & Checks
-- Build: `.github/workflows/build.yml` (on PR) → runs `cdk-construct-build` (compile + tests)
-- Release: `release.yml` (on main) → `cdk-construct-release`
+- Build: `.github/workflows/build.yml` (on PR) → runs `p6-cdk-construct-build` (compile + tests)
+- Release: `release.yml` (on main) → `p6-cdk-construct-release`
 - PR lint: `pull-request-lint.yml` → semantic PR titles
 - Auto-merge & auto-approve flows present but not needed locally
 
