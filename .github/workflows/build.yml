@@ -2,19 +2,24 @@ name: Build
 
 on:
   pull_request: {}
-  workflow_dispatch: {}
-
-  # The merge queue needs `build` to report on the queue ref. merge_group is not
-  # dispatching org-wide, so mirror the push-on-queue-ref trigger the review
-  # workflows already use.
+  # merge_group plus the queue ref push, so `build` reports in the merge queue.
   push:
     branches:
       - gh-readonly-queue/**
+  merge_group: {}
+  workflow_dispatch: {}
+
+# event_name splits a queue ref push from its merge_group; only PR runs cancel.
+concurrency:
+  group: build-${{ github.event_name }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   build:
+    name: build
     runs-on: ubuntu-latest
     permissions:
+      contents: read
       id-token: write
     container:
       image: jsii/superchain:1-bookworm-slim-node24
