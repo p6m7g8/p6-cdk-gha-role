@@ -51,36 +51,36 @@
     "node": ">= 24.12.0"
   },
   "devDependencies": {
-    "@antfu/eslint-config": "^6.7.3",
+    "@antfu/eslint-config": "^11.0.0",
     "@types/jest": "^30.0.0",
-    "@types/node": "^25.0.6",
-    "@typescript-eslint/eslint-plugin": "^8.52.0",
-    "@typescript-eslint/parser": "^8.52.0",
-    "aws-cdk": "^2.1100.3",
-    "aws-cdk-lib": "^2.234.1",
-    "cdk-dia": "^0.12.1",
-    "constructs": "^10.4.4",
-    "eslint": "^9.39.2",
+    "@types/node": "^26.6.12",
+    "@typescript-eslint/eslint-plugin": "^8.79.0",
+    "@typescript-eslint/parser": "^8.79.0",
+    "aws-cdk": "^2.1153.0",
+    "aws-cdk-lib": "^2.280.1",
+    "cdk-dia": "^0.12.4",
+    "constructs": "^10.8.1",
+    "eslint": "^10.17.0",
     "eslint-plugin-import": "^2.32.0",
     "http-server": "^14.1.1",
-    "jest": "^30.2.0",
-    "jsii": "^5.9.22",
-    "jsii-diff": "^1.125.0",
-    "jsii-docgen": "^10.11.11",
-    "jsii-pacmak": "^1.125.0",
-    "jsii-rosetta": "^5.9.25",
-    "publib": "^0.2.1027",
-    "ts-jest": "^29.4.6",
+    "jest": "^30.5.2",
+    "jsii": "^7.1.3",
+    "jsii-diff": "^1.501.1",
+    "jsii-docgen": "^10.14.1",
+    "jsii-pacmak": "^1.145.0",
+    "jsii-rosetta": "^7.1.4",
+    "publib": "^0.3.21",
+    "ts-jest": "^29.4.16",
     "ts-node": "^10.9.2",
-    "typescript": "^5.9.3"
+    "typescript": "~5.9"
   },
   "peerDependencies": {
     "aws-cdk-lib": "^2.220.0",
     "constructs": "^10.4.2"
   },
   "dependencies": {
-    "aws-cdk-lib": "^2.234.1",
-    "constructs": "^10.4.4"
+    "aws-cdk-lib": "^2.280.1",
+    "constructs": "^10.8.1"
   },
   "bundledDependencies": [],
   "keywords": [
